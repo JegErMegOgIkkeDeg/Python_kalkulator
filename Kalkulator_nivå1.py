@@ -14,8 +14,6 @@ elif sammensetting == "/":
     print(tall_1, "/", tall_2, "=", tall_1 / tall_2)
 elif sammensetting == "**":
     print(tall_1, "**", tall_2, "=", tall_1 ** tall_2)
-elif sammensetting == "%":
-    print(tall_1, "%", tall_2, "=", tall_1 % tall_2)
 else:
     print("Ugyldig operasjon.")
 
