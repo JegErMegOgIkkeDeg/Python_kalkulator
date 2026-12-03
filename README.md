@@ -1,6 +1,14 @@
-# Python_kalkulator
-Jeg har gjort nivå 1, og begynt på nivå 2, og laget en enkel kalkulator.
+# Python kalkulator
+
+## Beskrivelse
+Jeg har gjort nivå 1 og laget en enkel kalkulator.
 I kalkulatoren min kan du:
 - Regne ut tall med +, -, *, / og **.
-- Bruke desimaltall
-Du trykker på "play" knappen i høyre hjørnet (på VSC) eller shift + enter.
+- Regne med heltall
+Jeg brukte VSC til å lage kalkulatoren min.
+
+## Bruk av kalkulatoren
+Kalkulatoren er enkel å bruke. Du trykker på "play" knappen øverst i høyre hjørne (i VSC) eller shift + enter.
+Du blir da sport om å skrive inn et tall (x2) Disse tallene må være heltall.
+Deretter skal du skrive inn hvordan du vil regne disse tallene sammen. Du kan velge mellom +, -, *, / og **
+Så viser den hva du har regnet ut, hvordan, og svaret.
