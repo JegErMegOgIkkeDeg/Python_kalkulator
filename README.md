@@ -5,7 +5,8 @@ Jeg har gjort nivå 1 og laget en enkel kalkulator.
 I kalkulatoren min kan du:
 - Regne med regneartene +, -, *, / og **.
 - Regne med heltall
-Jeg brukte VSC til å lage kalkulatoren min.
+
+Jeg bruke VSC til å lage kalkulatoren min.
 
 ## Bruk av kalkulatoren
 Kalkulatoren er enkel å bruke. Du trykker på "play" knappen øverst i høyre hjørne (i VSC) eller shift + enter.
